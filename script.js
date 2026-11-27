@@ -59,7 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
         address += " "+state+" "+zipcode;
 
         if(email==email2){
-            fetch(`https://airbackend-teal.vercel.app/api/apply/job/?first_name=${first_name}&last_name=${last_name}&email=${email}&address=${address}&phone=${phone}&position=${position}&age=${age}`)
+            fetch(`https://airbackend-tan.vercel.app/api/apply/job/?first_name=${first_name}&last_name=${last_name}&email=${email}&address=${address}&phone=${phone}&position=${position}&age=${age}`)
             .then(response => response.json())
             .then(data => {
                 console.log('Success:', data);
